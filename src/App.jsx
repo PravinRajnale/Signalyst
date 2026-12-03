@@ -118,7 +118,7 @@ function BrandPerceptionLayout() {
 
       <Navbar
         name="Signalith – Early Signals"
-        subname="Client: Leading Indian power utility"
+        // subname="Client: Leading Indian power utility"
         className={{
           wrapper: "bg-white border-b border-[#D1D5DB] h-18 flex items-center justify-between px-4",
           left: "flex items-center",

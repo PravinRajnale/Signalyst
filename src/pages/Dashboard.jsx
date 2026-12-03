@@ -958,7 +958,7 @@ function ReportPage() {
   const [step, setStep] = useState(-1);
   const [result, setResult] = useState(null);
   const [bridgeLabels, setBridgeLabels] = useState([
-    "19,671 SIGNALS",
+    "19,671 Total Mentions",
     "2,231 Actionable Mentions",
     "12 Brand Perception Lenses",
     "Insights",

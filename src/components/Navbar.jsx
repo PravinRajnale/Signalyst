@@ -129,10 +129,10 @@ function Navbar({ name, subname }) {
                         {name}
                     </h1>
 
-                    <span className="rounded-full border border-gray-300 px-3 py-1 text-xs font-medium text-gray-600 whitespace-nowrap">
+                    {/* <span className="rounded-full border border-gray-300 px-3 py-1 text-xs font-medium text-gray-600 whitespace-nowrap">
                        {subname}
-                        {/* Client: Leading Indian power utility (masked) */}
-                    </span>
+                        
+                    </span> */}
                 </div>
             </div>
 
