@@ -182,7 +182,7 @@ function BrandInfringementLayout() {
 function App() {
   return (
     // <BrowserRouter>
-      <BrowserRouter basename="/Social-Media-Governance-AI">
+      <BrowserRouter basename="/Signalyst">
       <Routes>
 
         <Route path="/" element={<Index />} />
