@@ -1,0 +1,182 @@
+[
+  {
+    "lens": "Nicotine vs Combustion Misconceptions",
+    "top_themes": [
+      "'Nicotine causes cancer' belief",
+      "'Heated is the same as smoking'",
+      "'Pouches are harmless because there's no tobacco'",
+      "Confusion over what 'smoke-free' means"
+    ],
+    "key_insights": [
+      "Misconceptions spike whenever science is shared by corporate handles. Replies conflate nicotine with smoke, tar and combustion.",
+      "The confusion runs both ways: some believe nicotine itself causes cancer, while others treat pouches as harmless. Both make credible science communication harder."
+    ],
+    "count": 322,
+    "percentage": 14
+  },
+  {
+    "lens": "EU Tax & Regulation Debate",
+    "top_themes": [
+      "Tax directive revision and expected price rises",
+      "Calls to treat all nicotine products the same",
+      "Criticism of industry lobbying",
+      "Uncertainty over the next Tobacco Products Directive"
+    ],
+    "key_insights": [
+      "Coverage peaks around EU Council discussions on the tax directive, and consumer reaction focuses almost entirely on price.",
+      "Criticism of industry lobbying is the most shared angle in policy media and is regularly picked up by MEPs and health NGOs."
+    ],
+    "count": 278,
+    "percentage": 12
+  },
+  {
+    "lens": "National Bans & Restrictions",
+    "top_themes": [
+      "France's ban on oral nicotine products",
+      "Poland's flavour restrictions",
+      "UK debate on new tobacco and vape rules",
+      "Cross-border buying and 'is it legal here?' confusion"
+    ],
+    "key_insights": [
+      "France's ban drives talk of buying across the border (Belgium, Spain, Luxembourg) and of grey-market sellers.",
+      "The same product faces different rules in each country, so 'is it legal here?' is one of the most common questions."
+    ],
+    "count": 216,
+    "percentage": 10
+  },
+  {
+    "lens": "Trust in Industry Science",
+    "top_themes": [
+      "'Industry-funded means biased'",
+      "Requests for independent replication",
+      "Historic distrust of the tobacco industry",
+      "Data shared without context"
+    ],
+    "key_insights": [
+      "Sceptical replies appear on almost every science post from a corporate handle. Posts that link to independent, peer-reviewed sources draw about 40% fewer negative replies.",
+      "This distrust sits underneath the Misconceptions lens: people reject the message because of who it comes from."
+    ],
+    "count": 208,
+    "percentage": 9
+  },
+  {
+    "lens": "Youth Access Concerns",
+    "top_themes": [
+      "Pouch and vape use among teenagers on social media",
+      "Flavours and packaging seen as youth-appealing",
+      "Gaps in online age verification",
+      "Parents and teachers asking how to spot use"
+    ],
+    "key_insights": [
+      "Concern is driven by parents, teachers and health bodies. Posts citing school incidents get the most shares in the whole scan.",
+      "Any category content that looks like lifestyle marketing draws youth-appeal accusations, so strict adult-only framing is essential."
+    ],
+    "count": 204,
+    "percentage": 9
+  },
+  {
+    "lens": "Unanswered Search Questions",
+    "top_themes": [
+      "'Is heated tobacco less harmful than smoking?'",
+      "'Is nicotine bad for you?'",
+      "'Can I travel with pouches or devices?'",
+      "'How do I quit or switch?'"
+    ],
+    "key_insights": [
+      "Questions are rising ahead of New Year resolutions. Clear, sourced answers rarely appear on the first page of search results.",
+      "Travel questions about what is legal where have grown since France's ban, especially before holidays."
+    ],
+    "count": 196,
+    "percentage": 9
+  },
+  {
+    "lens": "Employee Voice & Transformation",
+    "top_themes": [
+      "Pride in the smoke-free transformation mission",
+      "Strong science and learning careers",
+      "Restructuring and job uncertainty in factories",
+      "Stigma when telling friends where they work"
+    ],
+    "key_insights": [
+      "Employees in science and commercial roles speak with pride about the transformation, and their posts are seen as more credible than corporate ones.",
+      "Factory restructuring creates anxiety, and those posts are picked up by local media in Poland and Italy."
+    ],
+    "count": 180,
+    "percentage": 8
+  },
+  {
+    "lens": "Device & Consumer Care",
+    "top_themes": [
+      "Quick device replacement praised",
+      "Easy-to-use devices and app",
+      "Device faults, battery and charging issues",
+      "Long waits for warranty claims"
+    ],
+    "key_insights": [
+      "Fast replacement is the most praised moment in the consumer journey, and positive reviews often mention it by name.",
+      "Warranty waits of more than a week turn satisfied consumers into one-star reviewers."
+    ],
+    "count": 178,
+    "percentage": 8
+  },
+  {
+    "lens": "Expert & Leadership Voice",
+    "top_themes": [
+      "Scientists explaining research in plain language",
+      "Named experts answering questions live",
+      "Corporate-handle posts ignored or heavily criticised",
+      "Jargon-heavy content"
+    ],
+    "key_insights": [
+      "Posts by named scientists and R&D leaders draw about 8x the engagement of corporate-handle posts (800+ vs about 100 reactions).",
+      "Corporate-handle posts collect replies that outnumber their likes, and the same content performs well when a named expert posts it."
+    ],
+    "count": 142,
+    "percentage": 6
+  },
+  {
+    "lens": "Illicit Trade & Counterfeits",
+    "top_themes": [
+      "Counterfeit pouches and sticks sold online",
+      "Grey-market cross-border sales after France's ban",
+      "Fake products on marketplaces and social media",
+      "Calls for stronger enforcement"
+    ],
+    "key_insights": [
+      "Mentions of counterfeit and grey-market products have risen sharply in the last four weeks, mostly in France and Poland.",
+      "Consumers who unknowingly buy fakes blame the category, not the seller."
+    ],
+    "count": 124,
+    "percentage": 6
+  },
+  {
+    "lens": "Platform Fit & Content Fatigue",
+    "top_themes": [
+      "Same post copied across platforms",
+      "Long videos that go unwatched",
+      "Corporate tone on Reddit backfires",
+      "Criticism of closed comment sections"
+    ],
+    "key_insights": [
+      "Identical posts across platforms get the lowest engagement. Reddit audiences react especially badly to corporate tone.",
+      "Long science videos with internal titles average a few hundred views, while the same questions get thousands of searches."
+    ],
+    "count": 104,
+    "percentage": 5
+  },
+  {
+    "lens": "Device Waste & Sustainability",
+    "top_themes": [
+      "Disposable vape litter",
+      "Device and battery recycling questions",
+      "Pouch litter in public spaces",
+      "Plastic packaging"
+    ],
+    "key_insights": [
+      "Litter photos from city streets are the most shared format and are often posted by local councils and clean-up groups.",
+      "'How do I recycle this device?' is a frequent, unanswered question."
+    ],
+    "count": 79,
+    "percentage": 4
+  }
+]
