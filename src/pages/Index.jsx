@@ -8,9 +8,9 @@ export default function Index() {
   const apps = [
     {
       id: 1,
-      name: "Signalyst – Early Signals",
+      name: "Signalith – Early Signals",
       description: "AI-powered brand perception monitoring that detects emerging risks, identifies early warning signals, and enables proactive crisis management.",
-      category: "Signalyst – Early Signals",
+      category: "Signalith – Early Signals",
       key: "/brand-perception",
       icon: "ti-eye",
       color: "blue",
